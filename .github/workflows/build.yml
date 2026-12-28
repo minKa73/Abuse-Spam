@@ -15,6 +15,9 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Install Build Tools
+        run: sdkmanager "build-tools;34.0.0"
+      
       - name: Install system dependencies for Buildozer
         run: |
           sudo apt-get update
