@@ -1,1 +1,1 @@
-Spam melden und zukünftig vermeiden
+junk mail response and further eliminate
