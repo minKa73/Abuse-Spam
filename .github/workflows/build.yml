@@ -18,8 +18,8 @@ jobs:
       - name: Install Build Tools
         run: |
              export PATH=$PATH:$ANDROID_HOME/cmdline-tools/latest/bin
-             yes| sdkmanager --licenses
-             yes| sdkmanager "build-tools;34.0.0" "platforms;android-34"
+             bash -c "yes| sdkmanager --licenses"
+             bash -c "yes| sdkmanager "build-tools;34.0.0" "platforms;android-34""
              echo "$ANDROID_HOME/cmd-line-tools/latest/bin" >> "$GITHUB_PATH
 
       - name: Install system dependencies for Buildozer
