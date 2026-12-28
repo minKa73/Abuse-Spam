@@ -1,1 +1,1 @@
-Abuse Spam
+Spam melden und zukünftig vermeiden
