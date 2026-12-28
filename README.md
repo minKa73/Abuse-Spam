@@ -1,2 +1,1 @@
-# Abuse-Spam
-APK gegen Spam/Junk
+Abuse Spam
