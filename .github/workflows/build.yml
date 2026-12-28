@@ -21,8 +21,8 @@ jobs:
              echo "8933bad16c449886ee3d2d9853026c116fa07253" > "$ANDROID_HOME/licenses/android-sdk-license"
              echo "8933bad16c449886ee3d2d9853026c116fa07253" > "$ANDROID_HOME/licenses/android-sdk-preview-license"
         run: |
-             yes| sdkmanager --update
              export PATH=$PATH:$ANDROID_HOME/cmdline-tools/latest/bin
+             yes| sdkmanager --update
              bash -c "yes| sdkmanager --licenses"
              bash -c "yes| sdkmanager "build-tools;34.0.0" "platforms;android-34""
              echo "$ANDROID_HOME/cmd-line-tools/latest/bin" >> "$GITHUB_PATH
