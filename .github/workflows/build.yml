@@ -17,6 +17,8 @@ jobs:
 
       - name: Install Build Tools
         uses: android-actions/setup-android@v3
+        with:
+          cmdline-tools: true
 
       - name: Install system dependencies for Buildozer
         run: |
