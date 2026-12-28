@@ -16,8 +16,9 @@ jobs:
           python-version: "3.11"
 
       - name: Install Build Tools
-        run: sdkmanager "build-tools;34.0.0"
-      
+        run: 
+            echo "$ANDROID_HOME/cmd-line-tools/latest/bin" >> "$GITHUB_PATH"
+
       - name: Install system dependencies for Buildozer
         run: |
           sudo apt-get update
