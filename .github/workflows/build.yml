@@ -39,9 +39,8 @@ jobs:
           key: buildozer-${{ runner.os }}-${{ hashFiles('buildozer.spec') }}
 
       - name: Build Debug APK
-        run: |
-               export: PATH=$ANDROID_HOME=/home/runner/android/platform/android-sdk
-               python3 -m buildozer android debug
+        run: 
+             python3 -m buildozer android debug
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
